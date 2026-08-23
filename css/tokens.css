@@ -1,0 +1,41 @@
+/* ============================================================
+   CRAVEHOUSE — tokens.css
+   Charcoal engine room · cream paper · red/orange/yellow fire.
+   Bold, playful, loud — but disciplined: one accent at a time.
+   ============================================================ */
+:root{
+  --char:#111111;
+  --char-2:#171717;
+  --char-3:#1E1B17;
+  --cream:#FFF4DD;
+  --cream-2:#F5E8C8;
+  --red:#E6392F;
+  --orng:#FF7A00;
+  --yell:#FFD23F;
+  --grn:#48A868;
+  --wht:#FFFFFF;
+
+  --ink:#111111;
+  --ink-dim:rgba(17,17,17,.64);
+  --ink-faint:rgba(17,17,17,.36);
+  --line:rgba(17,17,17,.16);
+
+  --cream-dim:rgba(255,244,221,.66);
+  --cream-faint:rgba(255,244,221,.34);
+  --line-l:rgba(255,244,221,.16);
+
+  --disp:'Archivo Black',Impact,sans-serif;
+  --sans:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
+
+  --r-md:16px; --r-lg:24px; --r-xl:32px; --r-pill:999px;
+  --max:1560px;
+  --gutter:clamp(1.1rem,3.4vw,3.4rem);
+  --nav-h:84px;
+
+  --spring:cubic-bezier(.34,1.7,.5,1);   /* extra bounce — fast food energy */
+  --ease:cubic-bezier(.22,1,.36,1);
+  --snap:cubic-bezier(.85,0,.15,1);
+
+  --shadow-sticker:6px 6px 0 rgba(17,17,17,.9);
+  --shadow-soft:0 24px 50px rgba(0,0,0,.35);
+}

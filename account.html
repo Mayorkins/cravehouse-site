@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account — CRAVEHOUSE</title>
+<meta name="description" content="Your Cravehouse account: orders, points, addresses and preferences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E6392F'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='36' fill='%23FFD23F' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="account">
+
+<main class="acct">
+  <div class="pagehead">
+    <span class="k o">Account</span>
+    <h1 class="t">HEY, YOU. 👋</h1>
+    <p class="sub" id="acct-sub">Your orders, your points, your favorite ways to crave — all in one spot.</p>
+  </div>
+
+  <section class="sec" style="padding-top:clamp(2.4rem,5vw,4rem)">
+    <div class="acctgrid">
+      <nav class="acctnav" aria-label="Account sections">
+        <button class="act" data-pane="orders">🧾 Orders</button>
+        <button data-pane="club">🏆 Crave Club</button>
+        <button data-pane="addresses">📍 Addresses</button>
+        <button data-pane="profile">👤 Profile</button>
+      </nav>
+
+      <div>
+        <!-- ORDERS -->
+        <div class="acctpane on" data-pane="orders">
+          <div class="panecard">
+            <h3>Order history</h3>
+            <div id="orders-list"></div>
+          </div>
+        </div>
+
+        <!-- CLUB -->
+        <div class="acctpane" data-pane="club">
+          <div class="clubcard panecard" style="background:var(--ink);color:var(--cream)">
+            <div class="t">🏆 Crave Club</div>
+            <div class="pts" style="margin-top:1.2rem">
+              <div>
+                <div class="num" id="club-points">0</div>
+                <div style="font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7">Points</div>
+              </div>
+              <div style="flex:1;min-width:180px">
+                <div style="height:12px;border-radius:99px;background:rgba(255,244,221,.15);overflow:hidden;margin-bottom:.5rem">
+                  <i id="club-bar" style="display:block;height:100%;width:0;background:var(--yell);border-radius:99px;transition:width .8s var(--spring)"></i>
+                </div>
+                <p style="font-size:.85rem;opacity:.75" id="club-note">500 pts = free Classic Fries · 1,200 pts = free Smash Classic</p>
+              </div>
+            </div>
+          </div>
+          <div class="panecard">
+            <h3>How it works</h3>
+            <p style="font-size:.92rem;line-height:1.7;opacity:.75">Every ₦1,000 spent earns 10 points, automatically. Points land the moment your order is placed and never expire — loyalty without homework.</p>
+          </div>
+        </div>
+
+        <!-- ADDRESSES -->
+        <div class="acctpane" data-pane="addresses">
+          <div class="panecard">
+            <h3>Saved addresses</h3>
+            <div id="addr-list"></div>
+            <div class="frow" style="margin-top:1rem">
+              <div class="field"><label for="new-addr">Add a new one</label><input id="new-addr" placeholder="Street, area, landmark…"></div>
+              <button class="btn ink" id="addr-add" style="align-self:flex-end">Save address</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="acctpane" data-pane="profile">
+          <div class="panecard">
+            <h3>Profile</h3>
+            <div class="frow">
+              <div class="field"><label for="p-name">Full name</label><input id="p-name" placeholder="Your name"></div>
+              <div class="field"><label for="p-phone">Phone</label><input id="p-phone" type="tel" placeholder="0803 000 0000"></div>
+            </div>
+            <div class="frow" style="margin-top:1rem">
+              <div class="field"><label for="p-email">Email</label><input id="p-email" type="email" placeholder="you@email.com"></div>
+              <div class="field"><label for="p-spice">Default spice level</label>
+                <select id="p-spice"><option>None — keep it mild</option><option>🌶 Warm</option><option>🌶🌶 Hot</option><option>🌶🌶🌶 Crave heat</option></select>
+              </div>
+            </div>
+            <button class="btn" id="profile-save" style="margin-top:1.4rem">Save profile</button>
+          </div>
+          <div class="panecard">
+            <h3>Demo mode</h3>
+            <p style="font-size:.9rem;line-height:1.7;opacity:.75;margin-bottom:1rem">This prototype keeps everything in your browser (localStorage, keys prefixed <code>crv-</code>). Wire it to Supabase Auth + the orders table and it's real.</p>
+            <button class="btn ghost" id="wipe" style="color:var(--ink);border-color:var(--ink)">Clear my demo data</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module" src="js/account.js"></script>
+</body>
+</html>

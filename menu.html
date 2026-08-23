@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — CRAVEHOUSE</title>
+<meta name="description" content="The full Cravehouse menu: smash burgers, crispy chicken, wraps, loaded sides, thick shakes, desserts and money-saving combos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E6392F'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='36' fill='%23FFD23F' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="menu">
+
+<main>
+  <div class="pagehead">
+    <span class="k o">The full menu</span>
+    <h1 class="t">PICK YOUR<br>POISON. 🍔</h1>
+    <p class="sub">Everything is made to order — nothing sits under a heat lamp on our watch. Prices in Naira, flavor in abundance.</p>
+  </div>
+
+  <section class="sec menusec" style="padding-top:clamp(2.5rem,5vw,4rem)">
+    <div id="menu-root">
+      <div class="tabs" role="tablist" aria-label="Menu categories"></div>
+      <div class="mgrid"></div>
+    </div>
+  </section>
+
+  <section class="sec combos" id="deals">
+    <div class="head rv">
+      <div>
+        <span class="k y">Combo deals</span>
+        <h2 class="h-big">MORE FOOD.<br>LESS MONEY.</h2>
+      </div>
+      <p class="side">Locked-in savings for serious appetites.</p>
+    </div>
+    <div class="combgrid" id="deals-grid"></div>
+    <div style="text-align:center;margin-top:3rem">
+      <a class="btn ink" href="order.html" data-mag>Start an order <span class="arr">→</span></a>
+    </div>
+  </section>
+</main>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="module" src="js/menu.js"></script>
+</body>
+</html>

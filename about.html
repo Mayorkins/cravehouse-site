@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Story — CRAVEHOUSE</title>
+<meta name="description" content="Cravehouse started with one idea: make fast food feel special. Fresh ingredients, house-made sauces, real flavor, made to order.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E6392F'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='36' fill='%23FFD23F' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="about">
+
+<main class="aboutp">
+  <div class="pagehead">
+    <span class="k o">Our story</span>
+    <h1 class="t">MAKE FAST FOOD<br>FEEL SPECIAL.</h1>
+    <p class="sub">That was the whole idea on day one. It still is on day two-thousand-something.</p>
+  </div>
+
+  <section class="sec">
+    <div class="story rv">
+      <p><b style="color:var(--red)">2019.</b> One grill, one fryer, one stubborn belief: "fast" and "good" are not opposites. The first Cravehouse was a 12-seat room in Ikeja with a hand-painted sign and a sauce recipe written on the back of a receipt.</p>
+      <p>Word moved faster than our first delivery guy (sorry, Emeka). Within a year the queue was out the door most nights, and the only honest way to grow was to refuse every shortcut that got offered: no frozen patties, no mystery sauces, no heat lamps doing the cooking's job.</p>
+      <p>Today there are four Cravehouse kitchens across Lagos, a late-night counter in Surulere that runs until 3AM, and a delivery fleet that treats 25 minutes like a personal insult. The sign is printed now. The sauce is still a secret. Some things scale; some things stay sacred.</p>
+      <p>We still cook everything to order — your burger literally starts existing when you tap "place order". It costs us speed on paper. It pays off in the bite.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="statsrow">
+      <div class="statc rv"><div class="n">4</div><div class="l">Lagos kitchens</div></div>
+      <div class="statc rv" style="--d:.07s"><div class="n">1.2M+</div><div class="l">Burgers smashed</div></div>
+      <div class="statc rv" style="--d:.14s"><div class="n">27 min</div><div class="l">Average delivery</div></div>
+      <div class="statc rv" style="--d:.21s"><div class="n">90+</div><div class="l">Crew members</div></div>
+    </div>
+  </section>
+
+  <section class="sec how" style="padding-top:0">
+    <div class="head rv">
+      <div>
+        <span class="k">What we refuse to compromise</span>
+        <h2 class="h-big">THE HOUSE RULES</h2>
+      </div>
+    </div>
+    <div class="howgrid">
+      <div class="howcard rv"><h3>Fresh ingredients</h3><p>Produce is prepped every morning, beef is smashed to order, and anything that wouldn't survive a chef's own dinner table doesn't survive our receiving bay.</p></div>
+      <div class="howcard rv" style="--d:.1s"><h3>House-made sauces</h3><p>Every sauce is built in-house, in small batches, from recipes we genuinely do not publish. The orange one took 61 tries. It was worth 60 failures.</p></div>
+      <div class="howcard rv" style="--d:.2s"><h3>Real flavor</h3><p>Seasoning is a religion here. If a menu item can't make the whole crew quiet for a second, it goes back to development.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="locgrid" style="align-items:center">
+      <div class="imgbox rv" style="border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 rgba(17,17,17,.85);aspect-ratio:4/3">
+        <img src="assets/img/about-kitchen@1600.webp" alt="The Cravehouse kitchen mid-service — flames, smashed patties, organized chaos" loading="lazy">
+      </div>
+      <div class="imgbox rv" style="--d:.12s;border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 rgba(17,17,17,.85);aspect-ratio:4/3">
+        <img src="assets/img/about-ingredients@800.webp" alt="Fresh tomatoes, lettuce, cheese and the house sauce lineup" loading="lazy">
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:2rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;opacity:.6">Real kitchen. Real ingredients. No stock-photo energy.</p>
+  </section>
+
+  <section class="sec finalcta" id="cta">
+    <div class="wrap">
+      <h2 class="t rv">HUNGRY<br><em>YET?</em></h2>
+      <p class="rv" style="--d:.1s">The fryers are already warm.</p>
+      <div class="rv" style="--d:.18s;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <a class="btn ink" href="order.html" data-mag>Order now <span class="arr">→</span></a>
+        <a class="btn y" href="menu.html" data-mag>Browse menu</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module">
+  import { mountShell, initFx, initReveals } from './js/shell.js';
+  mountShell('about');
+  initFx();
+  initReveals();
+  /* image fade for imgbox */
+  document.querySelectorAll('.imgbox img').forEach((im) => {
+    if (im.complete) im.classList.add('ld');
+    else im.addEventListener('load', () => im.classList.add('ld'));
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order — CRAVEHOUSE</title>
+<meta name="description" content="Order Cravehouse for delivery or pickup. Hot in 25–35 minutes, tracked live the whole way.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E6392F'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='36' fill='%23FFD23F' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="order">
+
+<main class="orderpage">
+  <div class="owrap">
+
+    <!-- flow view -->
+    <div id="flow">
+      <span class="k">Order</span>
+      <h1 class="h-big" style="margin-top:.5rem">LET'S DO THIS.</h1>
+      <div class="oprog" id="oprog"></div>
+
+      <!-- STEP 1 · delivery or pickup -->
+      <section class="ostep on" data-step="1">
+        <h2 class="stitle">How are we getting it to you?</h2>
+        <div class="typecards">
+          <button class="typecard" data-mode="delivery">
+            <span class="ic">🛵</span>
+            <h3>Delivery</h3>
+            <p>25–35 min average · rider tracked live</p>
+          </button>
+          <button class="typecard" data-mode="pickup">
+            <span class="ic">🛍️</span>
+            <h3>Pickup</h3>
+            <p>Ready in 15 min · skip the queue</p>
+          </button>
+        </div>
+        <div class="locrow" id="locrow">
+          <div class="field">
+            <label for="addr">Delivery address</label>
+            <input id="addr" type="text" placeholder="Street, area, landmark…" autocomplete="street-address">
+            <p class="err">Tell us where the crave should land.</p>
+          </div>
+          <button class="btn ghost" id="geoloc" style="color:var(--ink);border-color:var(--ink);align-self:flex-end" type="button">📍 Use my location</button>
+          <div class="field" id="pickuploc" style="display:none">
+            <label for="pbranch">Pickup branch</label>
+            <select id="pbranch"></select>
+          </div>
+        </div>
+        <div class="oactions">
+          <button class="btn" data-next>Continue <span class="arr">→</span></button>
+        </div>
+      </section>
+
+      <!-- STEP 2 · food -->
+      <section class="ostep" data-step="2">
+        <h2 class="stitle">Build your order</h2>
+        <div id="menu-root" style="margin-bottom:2rem">
+          <div class="tabs" role="tablist" aria-label="Menu categories"></div>
+          <div class="mgrid"></div>
+        </div>
+        <div class="oactions">
+          <button class="btn ghost" style="color:var(--ink);border-color:var(--ink)" data-back>← Back</button>
+          <button class="btn" data-next>Review order <span class="arr">→</span></button>
+        </div>
+      </section>
+
+      <!-- STEP 3 · details + payment -->
+      <section class="ostep" data-step="3">
+        <h2 class="stitle">Your details</h2>
+        <div class="frow">
+          <div class="field"><label for="fname">Full name</label><input id="fname" autocomplete="name" placeholder="Ada Lovelace"><p class="err">We need a name for the order.</p></div>
+          <div class="field"><label for="fphone">Phone</label><input id="fphone" type="tel" autocomplete="tel" placeholder="0803 000 0000"><p class="err">A reachable phone number, please.</p></div>
+        </div>
+        <div class="frow" style="margin-top:1rem">
+          <div class="field"><label for="femail">Email</label><input id="femail" type="email" autocomplete="email" placeholder="you@email.com"><p class="err">That email looks off.</p></div>
+          <div class="field" id="faddrw"><label for="faddr">Delivery address</label><input id="faddr" placeholder="Street, area, landmark…"><p class="err">Address required for delivery.</p></div>
+        </div>
+        <h2 class="stitle" style="margin-top:2.4rem">Payment</h2>
+        <div class="payopts" id="payopts">
+          <button class="payopt act" data-pay="card"><span class="dot"></span><span>Card<span class="sub">Paystack / Stripe — secure checkout</span></span></button>
+          <button class="payopt" data-pay="apple"><span class="dot"></span><span>Apple Pay<span class="sub">One tap and done</span></span></button>
+          <button class="payopt" data-pay="google"><span class="dot"></span><span>Google Pay<span class="sub">One tap and done</span></span></button>
+          <button class="payopt" data-pay="cash"><span class="dot"></span><span>Cash on delivery<span class="sub">Pay the rider, keep it simple</span></span></button>
+        </div>
+        <div class="frow" id="cardfields" style="margin-top:1.2rem">
+          <div class="field" style="min-width:240px"><label for="ccnum">Card number</label><input id="ccnum" inputmode="numeric" placeholder="4242 4242 4242 4242" maxlength="19"></div>
+          <div class="field" style="min-width:120px;flex:0 1 130px"><label for="ccexp">Expiry</label><input id="ccexp" placeholder="MM/YY" maxlength="5"></div>
+          <div class="field" style="min-width:110px;flex:0 1 120px"><label for="cccvv">CVV</label><input id="cccvv" inputmode="numeric" placeholder="123" maxlength="4"></div>
+        </div>
+        <div class="oactions">
+          <button class="btn ghost" style="color:var(--ink);border-color:var(--ink)" data-back>← Back</button>
+          <button class="btn" data-next>Review order <span class="arr">→</span></button>
+        </div>
+      </section>
+
+      <!-- STEP 4 · review + place -->
+      <section class="ostep" data-step="4">
+        <h2 class="stitle">One last look 👀</h2>
+        <div class="ordergrid">
+          <div>
+            <div class="panecard">
+              <h3>Your items</h3>
+              <div id="review-items"></div>
+            </div>
+            <div class="panecard">
+              <h3>Details</h3>
+              <div id="review-meta" style="display:grid;gap:.5rem;font-size:.92rem"></div>
+            </div>
+          </div>
+          <aside class="osummary">
+            <div class="t">Summary</div>
+            <div class="rl" style="font-weight:700"><span><span id="sum-count">0</span> items</span><span id="sum-sub">₦0</span></div>
+            <div class="fee">
+              <div class="rl"><span>Delivery</span><span id="sum-fee">₦0</span></div>
+              <div class="rl"><span>Service</span><span class="free">Free</span></div>
+            </div>
+            <div class="gt"><span>Total</span><span id="sum-total">₦0</span></div>
+            <button class="btn" id="place" style="width:100%;margin-top:.6rem">Place order 🔥</button>
+            <p style="font-size:.72rem;opacity:.55;text-align:center;margin-top:.8rem">Demo checkout — no card is charged.</p>
+          </aside>
+        </div>
+        <div class="oactions">
+          <button class="btn ghost" style="color:var(--ink);border-color:var(--ink)" data-back>← Back</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- confirmation + live tracking view -->
+    <div id="done" style="display:none">
+      <div class="confirm">
+        <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></div>
+        <h1>YOUR ORDER IS<br>ON THE FIRE. 🔥</h1>
+        <div class="ordno" id="ordno">#CRV-0000</div>
+        <p id="conf-meta">Estimated delivery in <b>25–35 min</b>. Watch it move below — we'll keep this page updated live.</p>
+        <div class="trkbox">
+          <div class="top">
+            <span class="eta">ETA <b id="eta">25–35 min</b></span>
+            <span class="badge" style="color:var(--ink);border-color:var(--ink)"><span class="pulse"></span><span id="trk-status">Order received</span></span>
+          </div>
+          <div class="trksteps" id="trksteps">
+            <div class="ts" data-ts="1"><span class="d">🧾</span>Received</div>
+            <div class="ts" data-ts="2"><span class="d">👨‍🍳</span>Preparing</div>
+            <div class="ts" data-ts="3"><span class="d">🛵</span>On the way</div>
+            <div class="ts" data-ts="4"><span class="d">🏠</span>Delivered</div>
+          </div>
+          <div class="rider" aria-hidden="true">
+            <img class="bike" src="assets/img/rider@800.webp" alt="" style="object-fit:contain">
+            <span class="homeic">🏠</span>
+          </div>
+        </div>
+        <div style="display:flex;gap:1rem;justify-content:center;margin-top:2.4rem;flex-wrap:wrap">
+          <a class="btn ghost" style="color:var(--ink);border-color:var(--ink)" href="index.html">Back home</a>
+          <a class="btn" href="menu.html">Order more <span class="arr">→</span></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module" src="js/order.js"></script>
+</body>
+</html>

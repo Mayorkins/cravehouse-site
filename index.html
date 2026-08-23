@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRAVEHOUSE — Big Flavor. Zero Boring.</title>
+<meta name="description" content="Cravehouse: smash burgers, crispy chicken, loaded fries and thick shakes. Made to order, delivered hot, open late. Come hungry. Leave happy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E6392F'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='36' fill='%23FFD23F' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="home">
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="in">
+      <div class="kick rv">
+        <span class="badge"><span class="pulse"></span> Open now · delivering</span>
+        <span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span>
+        <span class="badge">4.9 · 12,400+ reviews</span>
+      </div>
+      <h1>
+        <span class="hl"><i>COME HUNGRY.</i></span>
+        <span class="hl" style="--d:.14s"><i class="l2">LEAVE HAPPY.</i></span>
+      </h1>
+      <div class="sub rv" style="--d:.15s">
+        <p>Smash burgers, crispy chicken, loaded fries and shakes thicker than your group chat excuses. Made to order. Delivered hot. Zero boring.</p>
+      </div>
+      <div class="ctas rv" style="--d:.25s">
+        <a class="btn" href="order.html" data-mag>Order now <span class="arr">→</span></a>
+        <a class="btn ghost" href="menu.html" data-mag>See the menu</a>
+      </div>
+      <div class="trust rv" style="--d:.35s">
+        <span class="tag">Since 2019</span>
+        <span class="tag" style="background:var(--grn);color:var(--cream)">4 locations</span>
+        <span class="tag" style="background:var(--cream)">25–35 min delivery</span>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="item burger" data-depth="14"><img src="assets/img/hero-burger@1600.webp" alt="" fetchpriority="high"></div>
+      <div class="item fries" data-depth="46"><img src="assets/img/fries@800.webp" alt="" loading="lazy"></div>
+      <div class="item shake" data-depth="34"><img src="assets/img/oreo-shake@800.webp" alt="" loading="lazy"></div>
+      <div class="item ring" data-depth="60"><img src="assets/img/onion-rings@800.webp" alt="" loading="lazy"></div>
+    </div>
+    <div class="scrollhint">Scroll for the good stuff</div>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-in">
+      <span>BIG FLAVOR. ZERO BORING. <b>★</b> COME HUNGRY. LEAVE HAPPY. <b>★</b> MADE TO ORDER <b>★</b> DELIVERED HOT <b>★</b> OPEN TILL LATE <b>★</b></span>
+      <span>BIG FLAVOR. ZERO BORING. <b>★</b> COME HUNGRY. LEAVE HAPPY. <b>★</b> MADE TO ORDER <b>★</b> DELIVERED HOT <b>★</b> OPEN TILL LATE <b>★</b></span>
+    </div>
+  </div>
+
+  <!-- ============ CRAVE LIST ============ -->
+  <section class="sec crave" id="crave">
+    <div class="head rv">
+      <div>
+        <span class="k">The greatest hits</span>
+        <h2 class="h-big">THE CRAVE LIST</h2>
+      </div>
+      <div>
+        <p class="side" style="color:var(--ink-dim)">The six things people will not stop ordering. Drag, pick, destroy.</p>
+        <div class="car-nav" style="margin-top:1rem">
+          <button class="carbtn" data-car="prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="carbtn" data-car="next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap carousel">
+      <div class="car-track" id="crave-track" data-cursor="drag"></div>
+    </div>
+    <div class="car-prog"><i id="crave-prog"></i></div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="sec menusec" id="menu">
+    <div class="head rv">
+      <div>
+        <span class="k o">Full menu</span>
+        <h2 class="h-big">HUNGRY? GOOD.</h2>
+      </div>
+      <div>
+        <p class="side" style="color:var(--ink-dim)">Every craving has a category. Pick one — or don't, we have combos for the indecisive.</p>
+        <a class="btn ink" href="menu.html" style="margin-top:1rem">Full menu <span class="arr">→</span></a>
+      </div>
+    </div>
+    <div id="home-menu">
+      <div class="tabs" role="tablist" aria-label="Menu categories"></div>
+      <div class="mgrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ COMBO DEALS ============ -->
+  <section class="sec combos" id="deals">
+    <div class="head rv">
+      <div>
+        <span class="k y">Combo deals</span>
+        <h2 class="h-big">MORE FOOD.<br>LESS MONEY.</h2>
+      </div>
+      <p class="side">Bundles built by people who understand appetite. Locked-in savings, zero math required.</p>
+    </div>
+    <div class="combgrid" id="combos-grid"></div>
+  </section>
+
+  <!-- ============ CRAVE BUILDER ============ -->
+  <section class="sec builder" id="builder">
+    <div class="head rv">
+      <div>
+        <span class="k y">Build your own</span>
+        <h2 class="h-big">LET'S CRAVE.</h2>
+      </div>
+      <p class="side">Four steps. Your rules. We knock 8% off because custom combos are a personality trait.</p>
+    </div>
+    <div class="steps" id="builder-steps"></div>
+    <div class="grid">
+      <div>
+        <h3 class="h-big" id="builder-title" style="font-size:clamp(1.4rem,3vw,2.2rem);margin-bottom:1.2rem"></h3>
+        <div class="bopts" id="builder-opts"></div>
+      </div>
+      <aside class="bsummary rv" aria-live="polite">
+        <div class="t">My combo</div>
+        <div id="builder-lines"></div>
+        <div class="total"><span>Total</span><span id="builder-total">₦0</span></div>
+        <p style="font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grn);margin-bottom:1rem" id="builder-save"></p>
+        <button class="btn" id="builder-add" disabled>Add my combo 🍔</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ SPECIAL ============ -->
+  <section class="sec special" id="special">
+    <div class="grid">
+      <div class="rv">
+        <span class="k">Chef's pick</span>
+        <h2 class="h-big" style="margin-top:.6rem">THIS ONE IS<br><em>DIFFERENT.</em></h2>
+        <p>The House Special is the burger we make when nobody is watching — then put on the menu anyway. Double-smashed beef, a scandalous amount of cheddar, bacon that actually crackles, onions caramelized to the edge and the house sauce we will never fully describe.</p>
+        <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap">
+          <button class="btn ink" data-add="house-special" data-mag>Add the special — ₦7,900</button>
+          <button class="btn ghost" style="border-color:var(--ink);color:var(--ink)" data-open="house-special">Customize it</button>
+        </div>
+      </div>
+      <div class="stg" id="special-stg">
+        <img class="burger" src="assets/img/special-burger@1600.webp" alt="The House Special burger with melting cheddar, bacon and caramelized onions">
+        <span class="chip c1" data-depth="18">Cheddar</span>
+        <span class="chip c2" data-depth="30">Smoked bacon</span>
+        <span class="chip c3" data-depth="24">House sauce</span>
+        <span class="chip c4" data-depth="38">Caramelized onions</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="sec how" id="how">
+    <div class="head rv">
+      <div>
+        <span class="k">Easy as 1·2·3</span>
+        <h2 class="h-big">HOW IT WORKS</h2>
+      </div>
+      <p class="side" style="color:var(--ink-dim)">From craving to door in three moves. No PhD required.</p>
+    </div>
+    <div class="howgrid">
+      <div class="howcard rv"><h3>Pick your food</h3><p>Browse the menu, build a combo or go straight for the Crave List. Your bag remembers everything — even if you're ordering at 2AM.</p></div>
+      <div class="howcard rv" style="--d:.1s"><h3>Place your order</h3><p>Delivery or pickup, pay however you like — card, wallet or cash on delivery. Forty-five seconds, tops.</p></div>
+      <div class="howcard rv" style="--d:.2s"><h3>We bring the crave</h3><p>Watch it happen live: received, prepping, on the move. Average drop is 25–35 minutes, still hot.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATIONS ============ -->
+  <section class="sec locs" id="locations">
+    <div class="head rv">
+      <div>
+        <span class="k r">Find us</span>
+        <h2 class="h-big">WE'RE PROBABLY<br>NEAR YOU.</h2>
+      </div>
+      <p class="side" style="color:var(--ink-dim)">Four spots across Lagos — and the Surulere kitchen doesn't sleep till 3AM.</p>
+    </div>
+    <div class="locgrid">
+      <div class="mapwrap rv" id="loc-map" aria-hidden="true"></div>
+      <div class="loclist" id="loc-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ LATE NIGHT ============ -->
+  <section class="sec latenight" id="late">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="grid">
+      <div class="rv">
+        <span class="k y">Late night</span>
+        <h2 class="t" style="margin-top:.6rem">STILL HUNGRY?<br><em>WE'RE STILL OPEN.</em></h2>
+        <span class="hrs">🌙 11PM — 3AM · every night</span>
+        <p style="margin-top:1.4rem;max-width:44ch;opacity:.75">When the city quiets down, our fryers get loud. A tighter menu, the same heat, delivery until 3AM from Surulere.</p>
+      </div>
+      <div class="menu rv" id="late-menu"></div>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL ============ -->
+  <section class="sec social" id="social">
+    <div class="head rv">
+      <div>
+        <span class="k">Community</span>
+        <h2 class="h-big">SHOW US YOUR CRAVE.</h2>
+      </div>
+      <p class="side" style="color:var(--ink-dim)">Tag <b>@cravehouse</b> — the best shots get reposted and occasionally fed.</p>
+    </div>
+    <div class="socgrid" id="social-grid"></div>
+    <p class="sochnote">Follow the chaos — <b>@cravehouse</b> everywhere</p>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="sec reviews" id="reviews">
+    <div class="wrap" style="position:relative">
+      <div class="revscore rv">
+        <span class="num" id="rev-num">4.9</span>
+        <span>
+          <span class="stars" style="font-size:1.5rem">★★★★★</span><br>
+          <span class="cnt">from 12,400+ orders</span>
+        </span>
+      </div>
+      <button class="carbtn revnav l" data-rev="prev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div style="overflow:hidden">
+        <div class="revtrack" id="rev-track"></div>
+      </div>
+      <button class="carbtn revnav r" data-rev="next" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="revdots" id="rev-dots"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT TEASER ============ -->
+  <section class="sec about-t" id="about">
+    <div class="grid">
+      <div class="rv">
+        <span class="k y">Our story</span>
+        <h2 class="t" style="margin-top:.6rem">WE STARTED WITH ONE IDEA: MAKE FAST FOOD FEEL <em>SPECIAL.</em></h2>
+        <p>Cravehouse began as one grill, one fryer and a stubborn belief that "fast" and "good" are not opposites. Six years later: four kitchens, a cult sauce, and a delivery fleet that knows Lagos like family.</p>
+        <div class="vals">
+          <div class="val"><b>Fresh ingredients</b><span>Prepped daily, never frozen patties</span></div>
+          <div class="val"><b>House-made sauces</b><span>Recipes we guard like secrets</span></div>
+          <div class="val"><b>Real flavor</b><span>No shortcuts, no bland, ever</span></div>
+          <div class="val"><b>Made to order</b><span>Your food starts when you tap</span></div>
+        </div>
+        <a class="btn" href="about.html" style="margin-top:1.8rem" data-mag>Read our story <span class="arr">→</span></a>
+      </div>
+      <div class="imgstack rv" style="--d:.15s">
+        <img class="a" src="assets/img/about-kitchen@1600.webp" alt="Cravehouse kitchen at full speed, flames and burgers on the grill" loading="lazy">
+        <img class="b" src="assets/img/about-ingredients@800.webp" alt="Fresh ingredients: tomatoes, lettuce, cheese and house sauce" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec faq" id="faq">
+    <div class="head rv" style="justify-content:center;text-align:center">
+      <div style="margin-inline:auto">
+        <span class="k">Questions</span>
+        <h2 class="h-big">BEFORE YOU ASK.</h2>
+      </div>
+    </div>
+    <div class="faqlist" id="faq-list"></div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="sec finalcta" id="cta">
+    <div class="ticker" style="background:var(--yell);color:var(--ink);border-color:var(--ink)" aria-hidden="true">
+      <div class="ticker-in">
+        <span>YOUR HUNGER CALLED <b>★</b> DON'T MAKE IT WAIT <b>★</b> ORDER IN 45 SECONDS <b>★</b>&nbsp;</span>
+        <span>YOUR HUNGER CALLED <b>★</b> DON'T MAKE IT WAIT <b>★</b> ORDER IN 45 SECONDS <b>★</b>&nbsp;</span>
+      </div>
+    </div>
+    <div class="wrap" style="padding-top:clamp(3rem,7vw,5rem)">
+      <h2 class="t rv">YOUR HUNGER<br><em>CALLED.</em></h2>
+      <p class="rv" style="--d:.1s">Don't make it wait.</p>
+      <div class="rv" style="--d:.18s;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:2">
+        <a class="btn ink" href="order.html" data-mag>Order now <span class="arr">→</span></a>
+        <a class="btn y" href="menu.html" data-mag>Browse menu</a>
+      </div>
+      <img class="img rv" style="--d:.25s" src="assets/img/cta-burger@1600.webp" alt="Extreme close-up of a cheeseburger with a dramatic cheese pull" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
